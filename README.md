@@ -1,11 +1,9 @@
 # SaniSight: Spatial-Based Health Risk Prediction System
 
-SaniSight is a data-driven Spatial Decision Support System built for our Machine Learning Final Project at BINUS University. It proactively predicts health risk levels in regional areas based on environmental data (sanitation quality, clean water access, waste volume, etc.) using classical machine learning techniques.
+SaniSight is a data-driven Spatial Decision Support System built for our Machine Learning Final Project. It proactively predicts health risk levels in regional areas based on environmental data (sanitation quality, clean water access, waste volume, etc.) using classical machine learning techniques.
 
-### Team Members
-- Anandhio Varistama
-- Jason Tirta
-- Muhammad Rizki Akbar
+### Team
+Built by a team of three students.
 
 ---
 

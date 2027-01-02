@@ -702,11 +702,7 @@ pg = st.navigation(
 )
 with st.sidebar:
     st.markdown(
-        """<div class="sidebar-info" style="font-weight:600; color:var(--primary); font-size:20px">BINUS University:</div>""",
+        """<div class="sidebar-info">Machine Learning final project by a team of three</div>""",
         unsafe_allow_html=True,
     )
-    for name in ["Anandhio Varistama", "Jason Tirta", "Muhammad Rizki Akbar"]:
-        st.markdown(
-            f"""<div class="sidebar-info">{name}</div>""", unsafe_allow_html=True
-        )
 pg.run()
